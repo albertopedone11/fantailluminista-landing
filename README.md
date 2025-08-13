@@ -10,7 +10,7 @@ Questa è la landing pubblica (HTML singolo) con logo e CTA verso l'app riservat
 Apri `index.html` e cerca `CTA_HREF` (oppure l'URL `https://app.fantailuminista.it`). Sostituiscilo con l'URL reale della tua app su Vercel, ad es.:
 
 ```html
-<a href="https://app-fantailuminista.vercel.app">Entra nell'Area Riservata</a>
+<a href="https://fantailluminista-app.vercel.app" class="btn btn-warning">Entra nell'Area Riservata</a>
 ```
 
 ## Pubblicazione su GitHub
