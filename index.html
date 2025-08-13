@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FANTAILLUMINISTA – Fantacalcio League</title>
+  <meta name="description" content="Fantacalcio FANTAILLUMINISTA: regolamento, albo d'oro, mercato con aste 24h e area riservata squadre." />
+  <meta property="og:title" content="FANTAILLUMINISTA" />
+  <meta property="og:description" content="Regolamento, albo d’oro e accesso area riservata." />
+  <meta property="og:image" content="logo.png" />
+  <link rel="icon" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{ --brand:#ca8a04; }
+    body{ font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+    .glass{ backdrop-filter: blur(10px); background-color: rgb(255 255 255 / 0.7); }
+  </style>
+</head>
+<body class="bg-slate-50">
+  <header class="relative">
+    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1543325479-7fc6787190e5?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center"></div>
+    <div class="absolute inset-0 bg-black/40"></div>
+    <div class="relative max-w-6xl mx-auto px-4 py-20 md:py-28 text-white">
+      <div class="flex items-center gap-4">
+        <img src="logo.png" alt="FANTAILLUMINISTA" class="w-16 h-16 rounded-full ring-4 ring-white/20" />
+        <div>
+          <h1 class="text-3xl md:text-5xl font-extrabold tracking-wide">FANTAILLUMINISTA</h1>
+          <p class="text-white/80 text-sm md:text-base">LVDΛ LVNGIMIRA ET LABORA · Fantacalcio League</p>
+        </div>
+      </div>
+      <div class="mt-8 grid gap-3 sm:flex">
+        <!-- Sostituisci CTA_HREF con l'URL della tua app (es. https://app.fantailuminista.it) -->
+        <a href="CTA_HREF" class="px-5 py-3 rounded-2xl bg-[color:var(--brand)] text-black font-semibold shadow hover:opacity-90">Entra nell'Area Riservata</a>
+        <a href="#regolamento" class="px-5 py-3 rounded-2xl glass text-black font-semibold shadow hover:bg-white">Leggi il Regolamento</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="max-w-6xl mx-auto px-4 -mt-10 grid md:grid-cols-3 gap-4">
+    <div class="rounded-2xl bg-white shadow-sm border p-5">
+      <h3 class="font-semibold">Mercato: aste 24h</h3>
+      <p class="text-sm text-slate-600 mt-1">Apri la scheda dello svincolato, i rilanci estendono sempre la scadenza. Timestamp ufficiale su ogni offerta.</p>
+    </div>
+    <div class="rounded-2xl bg-white shadow-sm border p-5">
+      <h3 class="font-semibold">Multiutente</h3>
+      <p class="text-sm text-slate-600 mt-1">Ogni squadra ha il proprio accesso. Tutto sincronizzato e visibile in tempo reale.</p>
+    </div>
+    <div class="rounded-2xl bg-white shadow-sm border p-5">
+      <h3 class="font-semibold">Trasparenza & Finanze</h3>
+      <p class="text-sm text-slate-600 mt-1">Depositi, acquisti, contratti e premi a colpo d'occhio. Storico completo dei movimenti.</p>
+    </div>
+  </section>
+
+  <section id="regolamento" class="max-w-6xl mx-auto px-4 mt-16">
+    <div class="rounded-2xl bg-white shadow-sm border p-6">
+      <div class="flex items-center justify-between">
+        <h2 class="text-xl font-bold">Regolamento (estratto)</h2>
+        <a href="#contatti" class="text-[color:var(--brand)] font-semibold">Hai dubbi? Scrivici</a>
+      </div>
+      <ul class="mt-4 text-slate-700 list-disc pl-6 space-y-2 text-sm">
+        <li>Crediti iniziali: 500 per squadra.</li>
+        <li>Asta svincolati: si chiude dopo 24h senza rilanci. Ogni nuovo rilancio resetta la scadenza.</li>
+        <li>Rinnovi contratti: a fine stagione secondo tabella costi condivisa.</li>
+        <li>Scambi: bilanciamento slot/ruoli e saldo positivo.</li>
+      </ul>
+      <div class="mt-4">
+        <a href="CTA_HREF" class="inline-block px-4 py-2 rounded-xl border font-medium hover:bg-slate-50">Regolamento completo nell'area riservata</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="albo" class="max-w-6xl mx-auto px-4 mt-16">
+    <div class="rounded-2xl bg-white shadow-sm border p-6">
+      <h2 class="text-xl font-bold">Albo d’oro</h2>
+      <div class="mt-4 grid sm:grid-cols-2 md:grid-cols-3 gap-3">
+        <div class="rounded-xl border p-4"><div class="text-slate-500 text-xs">2023/24</div><div class="font-semibold">Real Bisceglie</div></div>
+        <div class="rounded-xl border p-4"><div class="text-slate-500 text-xs">2022/23</div><div class="font-semibold">Birrareal</div></div>
+        <div class="rounded-xl border p-4"><div class="text-slate-500 text-xs">2021/22</div><div class="font-semibold">Dabu United</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 mt-16">
+    <div class="rounded-2xl bg-white shadow-sm border p-6">
+      <h2 class="text-xl font-bold">Come funziona il mercato</h2>
+      <ol class="mt-4 list-decimal pl-6 text-sm text-slate-700 space-y-2">
+        <li>Apri la scheda di uno svincolato e imposta la base d’asta.</li>
+        <li>Gli altri presidenti rilanciano. Ogni rilancio estende il timer.</li>
+        <li>Se passano 24h senza rilanci → asta chiusa. L’aggiudicazione e l’acquisto vengono registrati.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contatti" class="max-w-6xl mx-auto px-4 mt-16 mb-20 grid md:grid-cols-2 gap-4">
+    <div class="rounded-2xl bg-white shadow-sm border p-6">
+      <h2 class="text-xl font-bold">Contatti</h2>
+      <p class="text-sm text-slate-700 mt-2">Per supporto o richieste: <a href="mailto:commissione@fantailuminista.it" class="text-[color:var(--brand)] font-semibold">commissione@fantailuminista.it</a></p>
+    </div>
+    <div class="rounded-2xl bg-white shadow-sm border p-6">
+      <h2 class="text-xl font-bold">FAQ</h2>
+      <details class="mt-3 border rounded-xl p-3">
+        <summary class="font-semibold cursor-pointer">Chi può accedere all'area riservata?</summary>
+        <p class="text-sm text-slate-600 mt-2">I presidenti delle squadre iscritte. Accesso con email o Google.</p>
+      </details>
+      <details class="mt-3 border rounded-xl p-3">
+        <summary class="font-semibold cursor-pointer">Come apro un'asta?</summary>
+        <p class="text-sm text-slate-600 mt-2">Nell’area riservata → Mercato → “Apri asta”.</p>
+      </details>
+    </div>
+  </section>
+
+  <footer class="py-10 text-center text-xs text-slate-500">
+    © <script>document.write(new Date().getFullYear())</script> FANTAILLUMINISTA — Tutti i diritti riservati
+  </footer>
+
+  <script>
+    // Rimpiazza CTA_HREF via querystring ?app=URL oppure modifica direttamente l'HTML
+    const params = new URLSearchParams(location.search)
+    const app = params.get('app') || 'https://app.fantailuminista.it'
+    document.querySelectorAll('a[href="CTA_HREF"]').forEach(a=> a.setAttribute('href', app))
+  </script>
+</body>
+</html>
